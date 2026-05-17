@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "adsoyad": "eren gülkokan",
+    "email": "eren@gmail.com",
+    "sifre": "1415"
+  },
+  {
+    "id": 2,
+    "adsoyad": "Ayca Kumsal Akat",
+    "email": "aycakumsal1712@gmail.com",
+    "sifre": "6457"
+  },
+  {
+    "id": 3,
+    "adsoyad": "ayca akat",
+    "email": "ayca@gmail.com",
+    "sifre": "0000"
+  },
+  {
+    "id": 4,
+    "adsoyad": "mert",
+    "email": "mert",
+    "sifre": "1111"
+  }
+]

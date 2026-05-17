@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MiyHav - Sepetim</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+<section class="top fixed-top navbar-expand" style="background-color: #F1E7E7;">
+   
+    <div class="container p-1 fs-5">
+        <div class="row align-items-center">
+            <div class="col-lg-2  col-md-4 col-sm-4 col-4">
+                <a class="navbar-brand" href="index.html">
+                    <img src="../img/miyhav-logo.png" alt="MiyHav Logo" width="150" class="img-fluid rounded-circle" />
+                </a>
+            </div>
+            <div class="col-lg-5 col-md-6 col-sm-6 col-8 order-lg-last">
+                <div class="text-end">
+                    <a href="account.html" class="btn btn-outline-light text-black"><i class="fa-solid fa-paw"></i> Hesabım</a>
+                    <a href="login.html" class="btn btn-outline-light text-black"><i class="bi bi-person-circle"></i> Giriş Yap</a>
+                    <a href="register.html" class="btn btn-outline-light text-black"><i class="fa-solid fa-user-plus"></i> Kayıt Ol</a>
+                </div>
+            </div>
+            <div class="col-lg-5 col-12">
+                <form>
+                    <div class="input-group">
+                        <input type="text" class="form-control rounded-pill" placeholder="..." />
+                        <button class="btn btn-outline-light text-black">
+                            <i class="bi bi-search-heart-fill"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<nav class="navbar navbar-expand-lg" style="margin-top:159px; background-color: #FFDBDB;">
+    <div class="container">
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-top">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="navbar-top" class="collapse navbar-collapse justify-content-center">
+            <ul class="navbar-nav gap-5">
+                <li class="nav-item btn btn-outline-light text-black"><a href="index.html" class="nav-link">Anasayfa</a></li>
+                <li class="nav-item btn btn-outline-light text-black"><a href="donation.html" class="nav-link">Bağış Yap</a></li>
+                <li class="nav-item dropdown btn btn-outline-light text-black"><a href="product.html" class="nav-link">Ürünler</a></li>
+                <li class="nav-item dropdown btn btn-outline-light text-black">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Markalar</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="" class="dropdown-item">Royal Canin</a></li>
+                        <li><a href="" class="dropdown-item">Pro Plan (Purina)</a></li>
+                        <li><a href="" class="dropdown-item">Hill's Science Plan</a></li>
+                        <li><a href="" class="dropdown-item">Reflex</a></li>
+                        <li><a href="" class="dropdown-item">Whiskas</a></li>
+                        <li><a href="" class="dropdown-item">N&D (Farmina)</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item btn btn-outline-light text-black"><a href="adoption.html" class="nav-link">Yuva Arayanlar</a></li>
+                <li class="nav-item btn btn-outline-light text-black"><a href="basket.html" class="nav-link"><i class="bi bi-bag-check"></i> Sepetim</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5">
+    <h2 class="text-center mb-4">Sepetim</h2>
+    <div class="table-responsive">
+        <table class="table table-bordered text-center" id="sepetTablosu">
+            <thead class="table-danger">
+                <tr>
+                    <th>Ürün</th>
+                    <th>Birim Fiyat</th>
+                    <th>Miktar</th>
+                    <th>Ara Toplam</th>
+                    <th>Sil</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+    <div class="d-flex justify-content-between align-items-center mt-3">
+        <h5>Toplam Tutar: <span id="toplamFiyat">0 TL</span></h5>
+        <div>
+            <button class="btn btn-outline-danger me-2" id="btnSepetiTemizle">Sepeti Temizle</button>
+              
+
+        </div>
+    </div>
+</div>
+<!-- Ödeme Formu -->
+<div class="mt-5 p-4 container border rounded bg-white shadow-sm" style="max-width: 600px;">
+  <h3 class="mb-4 text-center fw-bold text-black">Ödeme Bilgileri</h3>
+  
+  <form id="odemeFormu" novalidate>
+    <div class="mb-3">
+      <label for="kartSahibi" class="form-label fw-semibold">Kart Sahibi Adı</label>
+      <input type="text" class="form-control form-control-lg rounded-pill" id="kartSahibi" placeholder="Ad Soyad" required />
+      <div class="invalid-feedback ps-3">Lütfen kart sahibinin adını giriniz.</div>
+    </div>
+
+    <div class="mb-3">
+      <label for="kartNumarasi" class="form-label fw-semibold">Kart Numarası</label>
+      <input type="text" class="form-control form-control-lg rounded-pill" id="kartNumarasi" placeholder="1234 5678 9012 3456" maxlength="19" required pattern="\d{4} \d{4} \d{4} \d{4}" />
+      <div class="invalid-feedback ps-3">Geçerli kart numarasını giriniz (16 haneli, boşluklu).</div>
+    </div>
+
+    <div class="row gx-3">
+      <div class="col-md-6 mb-3">
+        <label for="sonKullanma" class="form-label fw-semibold">Son Kullanma Tarihi (AA/YY)</label>
+        <input type="text" class="form-control form-control-lg rounded-pill" id="sonKullanma" placeholder="MM/YY" required pattern="(0[1-9]|1[0-2])\/\d{2}" />
+        <div class="invalid-feedback ps-3">Geçerli son kullanma tarihi giriniz.</div>
+      </div>
+
+      <div class="col-md-6 mb-3">
+        <label for="cvv" class="form-label fw-semibold">CVV</label>
+        <input type="password" class="form-control form-control-lg rounded-pill" id="cvv" placeholder="123" maxlength="3" required pattern="\d{3}" />
+        <div class="invalid-feedback ps-3">3 haneli CVV giriniz.</div>
+      </div>
+    </div>
+
+    <button onclick="siparisiTamamla()" class="btn w-100 bg-danger-subtle">Siparişi Tamamla</button>
+  </form>
+</div>
+<script src="../js/sepetim.js"></script>
+<script src="../js/pasifLogin.js"></script>
+
+<footer class="text-light pt-5 pb-4" style="background-color: #4d301d;">
+    <div class="container text-md-start text-center">
+        <div class="row">
+            <!-- Footer içeriği kopya edildi -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+                <h5 class="text-uppercase fw-bold mb-3">MiyHav</h5>
+                <p>Hayvan sahiplendirmeyi ücretsiz ve güvenilir hale getirmek için kurulan bir platform. Aynı zamanda barınaklara destek sağlayan bir topluluk.</p>
+            </div>
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                <h6 class="text-uppercase fw-bold mb-3">Hızlı Erişim</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none">Anasayfa</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Yuva Arayanlar</a></li>
+                    <li><a href="#vet" class="text-light text-decoration-none">Veterinerler</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Petshop</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Bağış Yap</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-4">
+                <h6 class="text-uppercase fw-bold mb-3">İletişim</h6>
+                <p><i class="fas fa-home me-2"></i> İstanbul, Türkiye</p>
+                <p><i class="fas fa-envelope me-2"></i> info@miyhav.com</p>
+                <p><i class="fas fa-phone me-2"></i> +90 532 123 45 67</p>
+                <p><i class="fas fa-clock me-2"></i> 09:00 - 18:00 (Hafta içi)</p>
+            </div>
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                <h6 class="text-uppercase fw-bold mb-3">Bizi Takip Edin</h6>
+                <a href="#" class="text-light me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-light me-3 fs-5"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-light me-3 fs-5"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-light me-3 fs-5"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <div class="text-center mt-4 pt-3 border-top border-secondary">
+            <p class="mb-0">&copy; 2025 MiyHav | Tüm Hakları Saklıdır.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+  document.getElementById("odemeFormu").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const form = e.target;
+
+    if (!form.checkValidity()) {
+      form.classList.add("was-validated");
+      return;
+    }
+
+    // Ödeme başarılıysa siparişi tamamlama fonksiyonunu çağır
+    siparisiTamamla();
+
+    alert("Ödeme başarıyla tamamlandı! Siparişiniz alınmıştır.");
+    form.reset();
+    form.classList.remove("was-validated");
+  });
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

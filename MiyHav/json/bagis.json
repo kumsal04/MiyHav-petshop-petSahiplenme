@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1754657178537,
+    "tarih": "2025-08-08T12:46:18.537Z",
+    "tur": "mama",
+    "marka": "Royal Canin",
+    "miktar": 1,
+    "teslimSekli": "Kargo ile"
+  },
+  {
+    "id": 1754657209923,
+    "tarih": "2025-08-08T12:46:49.923Z",
+    "tur": "para",
+    "miktar": 2500,
+    "isim": "ayca",
+    "email": "ayca@gmail.com",
+    "odemeYontemi": "Banka Havalesi"
+  }
+]

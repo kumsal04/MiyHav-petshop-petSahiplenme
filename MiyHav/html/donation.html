@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>MiyHav</title>
+</head>
+<body>
+
+    <section class="top fixed-top navbar-expand" style="background-color: #F1E7E7;">
+        <div class="container p-1 fs-5">
+            <div class="row align-items-center">
+                <div class="col-lg-2  col-md-4 col-sm-4 col-4">
+                     <a class="navbar-brand" href="index.html">
+                         <img  src="../img/miyhav-logo.png" alt="MiyHav Logo" width="150" class="img-fluid rounded-circle">
+                    </a>
+                </div>
+                
+                <div class="col-lg-5 col-md-6 col-sm-6 col-8 order-lg-last">
+                    <div class="text-end">
+                        
+                              <!-- Hesabım -->
+                              <a href="account.html" class="btn btn-outline-light text-black">
+                                <i class="fa-solid fa-paw"></i> Hesabım
+                              </a>
+
+                            <!-- Giriş Yap -->
+                                <a href="login.html" class="btn btn-outline-light text-black">
+                                <i class="bi bi-person-circle"></i>
+                                <span>Giriş Yap</span>
+                                </a>
+
+                            <!-- Kayıt Ol -->
+                                <a href="register.html" class="btn btn-outline-light text-black">
+                                <i class="fa-solid fa-user-plus"></i>
+                                <span>Kayıt Ol</span>
+                                </a>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-12">
+                    <form>
+                        <div class="input-group">
+                            <input type="text" class="form-control rounded-pill" placeholder="...">
+                            <button class="btn btn-outline-light text-black">
+                                <i class="bi bi-search-heart-fill"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <nav class="navbar navbar-expand-lg " style="margin-top:159px; background-color: #FFDBDB;">
+        <div class="container">
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-top">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="navbar-top" class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav gap-5">
+                    <li class="nav-item btn btn-outline-light text-black">
+                        <a href="index.html" class="nav-link ">Anasayfa</a>
+                    </li>
+                    <li class="nav-item btn btn-outline-light text-black">
+                        <a href="#" class="nav-link">Bağış Yap</a>
+                    </li>
+                    <li class="nav-item dropdown btn btn-outline-light text-black">
+                        <a href="product.html" class="nav-link">Ürünler</a>
+                    </li>
+                    <li class="nav-item dropdown btn btn-outline-light text-black">
+                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" >Markalar</a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="" class="dropdown-item">Royal Canin</a>
+                            </li>
+                            <li>
+                                <a href="" class="dropdown-item">Pro Plan (Purina)</a>
+                            </li>
+                            <li>
+                                <a href="" class="dropdown-item">Hill's Science Plan</a>
+                            </li>
+                            <li>
+                                <a href="" class="dropdown-item">Reflex</a>
+                            </li>
+                            <li>
+                                <a href="" class="dropdown-item">Whiskas</a>
+                            </li>
+                            <li>
+                                <a href="" class="dropdown-item">N&D (Farmina) </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item btn btn-outline-light text-black">
+                        <a href="adoption.html" class="nav-link">Yuva Arayanlar</a>
+                    </li>
+                    <li class="nav-item btn btn-outline-light text-black">
+                        <a href="basket.html" class="nav-link"><i class="bi bi-bag-check"></i>
+                            <span>Sepetim</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<main class="container">
+  <section class="py-5">
+    <h2 class="text-center mb-4 fw-bold">Bağış Yap</h2>
+
+    <ul class="nav nav-tabs justify-content-center mb-4" id="bagisTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button
+          class="nav-link active"
+          id="mama-tab"
+          data-bs-toggle="tab"
+          data-bs-target="#mama"
+          type="button"
+          role="tab"
+          aria-controls="mama"
+          aria-selected="true"
+        >
+          Mama Bağışı
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button
+          class="nav-link"
+          id="para-tab"
+          data-bs-toggle="tab"
+          data-bs-target="#para"
+          type="button"
+          role="tab"
+          aria-controls="para"
+          aria-selected="false"
+        >
+          Para Bağışı
+        </button>
+      </li>
+    </ul>
+
+    <div class="tab-content" id="bagisTabsContent">
+      <!-- Mama Bağışı -->
+      <div
+        class="tab-pane fade show active"
+        id="mama"
+        role="tabpanel"
+        aria-labelledby="mama-tab"
+      >
+        <form class="border p-4 rounded shadow-sm" id="mamaForm" novalidate>
+          <div class="mb-3">
+            <label for="mamaMarka" class="form-label">Mama Markası</label>
+            <select id="mamaMarka" class="form-select" required>
+              <option value="" disabled selected>Marka seçin</option>
+              <option value="Royal Canin">Royal Canin</option>
+              <option value="Pro Plan">Pro Plan</option>
+              <option value="Hill's Science">Hill's Science</option>
+              <option value="Reflex">Reflex</option>
+              <option value="N&D">N&D</option>
+            </select>
+            <div class="invalid-feedback">Lütfen bir mama markası seçin.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="miktar" class="form-label">Miktar (adet/kg)</label>
+            <input type="number" class="form-control" id="miktar" min="1" required />
+            <div class="invalid-feedback">Lütfen geçerli bir miktar girin.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="teslimSekli" class="form-label">Teslim Şekli</label>
+            <select id="teslimSekli" class="form-select" required>
+              <option value="" disabled selected>Seçiniz</option>
+              <option value="Kargo ile">Kargo ile</option>
+              <option value="Barınağa teslim">Barınağa teslim</option>
+            </select>
+            <div class="invalid-feedback">Lütfen teslim şeklini seçin.</div>
+          </div>
+
+          <button id="mamaForm" class="btn custom-pink-btn w-100" type="submit">
+            Mama Bağışla
+          </button>
+        </form>
+      </div>
+
+      <!-- Para Bağışı -->
+      <div
+        class="tab-pane fade"
+        id="para"
+        role="tabpanel"
+        aria-labelledby="para-tab"
+      >
+        <form class="border p-4 rounded shadow-sm" id="paraForm" novalidate>
+          <div class="mb-3">
+            <label for="bagisTutar" class="form-label">Bağış Tutarı (₺)</label>
+            <input
+              type="number"
+              class="form-control"
+              id="bagisTutar"
+              min="1"
+              placeholder="Örn: 100"
+              required
+            />
+            <div class="invalid-feedback">Lütfen geçerli bir tutar girin.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="isim" class="form-label">İsim (İsteğe bağlı)</label>
+            <input type="text" class="form-control" id="isim" />
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">E-posta</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="ornek@mail.com"
+            />
+            <div class="invalid-feedback">Geçerli bir e-posta girin.</div>
+          </div>
+
+          <div class="mb-3">
+            <label for="odemeYontemi" class="form-label">Ödeme Yöntemi</label>
+            <select id="odemeYontemi" class="form-select" required>
+              <option value="" disabled selected>Seçiniz</option>
+              <option value="Kredi Kartı">Kredi Kartı</option>
+              <option value="Banka Havalesi">Banka Havalesi</option>
+            </select>
+            <div class="invalid-feedback">Lütfen bir ödeme yöntemi seçin.</div>
+          </div>
+
+          <button id="donatePara" class="btn custom-pink-btn w-100" type="submit">
+            Bağış Yap
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+ 
+    <section class="py-4" style="background-color: #F1E7E7;">
+       <div class="container">
+           <h3 class="text-start mb-4 fw-bold">Popüler Markalar</h3>
+            <div class="row gy-lg-0 gy-2">
+                <div class="col-lg-1 col-sm-4 ">
+                    <img src="../img/marka-1.webp"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-2.jpg"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-3.webp"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-4.webp"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-5.jpg"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-4.webp"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-7.jpg"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-8.webp"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-9.webp"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-10.webp"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-11.jpg"  class="img-fluid">
+                </div>
+                <div class="col-lg-1 col-sm-4">
+                    <img src="../img/marka-12.webp"  class="img-fluid">
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+<section class="py-5">
+  <div class="container">
+    <h3 class="fw-bold mb-4 text-center">Sıkça Sorulan Sorular</h3>
+
+    <div class="accordion" id="faqAccordion">
+
+      <!-- Soru 1 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq1">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#answer1" aria-expanded="true" aria-controls="answer1">
+            Hayvan sahiplendirme ücretsiz mi?
+          </button>
+        </h2>
+        <div id="answer1" class="accordion-collapse collapse show" aria-labelledby="faq1" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Evet, sitemiz üzerinden sahipleneceğiniz tüm hayvanlar tamamen <strong>ücretsiz</strong> olarak sahiplendirilir. Bu hizmetten herhangi bir ücret talep edilmez.
+          </div>
+        </div>
+      </div>
+
+      <!-- Soru 2 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq2">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer2" aria-expanded="false" aria-controls="answer2">
+            Sahiplendiğim hayvanın aşıları yapılmış mı olur?
+          </button>
+        </h2>
+        <div id="answer2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sahiplendirme ilanında aşı durumu belirtilir. Aşıları eksik olan hayvanlar için sitemizde bulunan <strong>ücretsiz veteriner hekimlerden</strong> randevu alabilirsiniz.
+          </div>
+        </div>
+      </div>
+
+      <!-- Soru 3 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq3">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer3" aria-expanded="false" aria-controls="answer3">
+            Bağış yapabilir miyim?
+          </button>
+        </h2>
+        <div id="answer3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Evet, sitemiz üzerinden hayvanlar için <strong>mama</strong> veya <strong>nakit bağış</strong> yapabilirsiniz. Bağışlar barınaktaki hayvanların tedavi, beslenme ve barınma ihtiyaçları için kullanılır.
+          </div>
+        </div>
+      </div>
+
+      <!-- Soru 4 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq4">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer4" aria-expanded="false" aria-controls="answer4">
+            Ücretsiz veteriner hizmeti nasıl alabilirim?
+          </button>
+        </h2>
+        <div id="answer4" class="accordion-collapse collapse" aria-labelledby="faq4" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sitemize üye olduktan sonra <strong>veterinerlerimizden online veya yüz yüze randevu</strong> alabilirsiniz. Bu hizmet sadece sahiplendirme üzerinden alınan hayvanlar için ücretsizdir.
+          </div>
+        </div>
+      </div>
+
+      <!-- Soru 5 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq5">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer5" aria-expanded="false" aria-controls="answer5">
+            Petshop ürünleri neden ücretli?
+          </button>
+        </h2>
+        <div id="answer5" class="accordion-collapse collapse" aria-labelledby="faq5" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sitemizdeki petshop bölümü kedi ve köpekler için özenle seçilmiş ürünler sunar. Satın alınan her ürünün geliri, barınaktaki hayvanların ihtiyaçları için kullanılır.
+          </div>
+        </div>
+      </div>
+
+      <!-- Soru 6 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq6">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer6" aria-expanded="false" aria-controls="answer6">
+            Sahiplendiğim hayvanı geri verebilir miyim?
+          </button>
+        </h2>
+        <div id="answer6" class="accordion-collapse collapse" aria-labelledby="faq6" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sahiplendirme sonrası uyum süreci önemlidir. Eğer zorunlu bir sebebiniz varsa, sitemiz üzerinden <strong>“Sahiplendirmeyi Geri Bildir”</strong> formunu doldurarak destek alabilirsiniz.
+          </div>
+        </div>
+      </div>
+
+      <!-- Soru 7 -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="faq7">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer7" aria-expanded="false" aria-controls="answer7">
+            Evde bakamayacağım bir hayvanım var, ilan verebilir miyim?
+          </button>
+        </h2>
+        <div id="answer7" class="accordion-collapse collapse" aria-labelledby="faq7" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Evet, sistemimize üye olarak barınak kurallarına uygun şekilde <strong>sahiplendirme ilanı</strong> oluşturabilirsiniz. Tüm ilanlar ekibimiz tarafından onaylanır.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class=" text-light pt-5 pb-4" style="background-color: #4d301d;">
+  <div class="container text-md-start text-center">
+    <div class="row">
+
+      <!-- Hakkımızda -->
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+        <h5 class="text-uppercase fw-bold mb-3">MiyHav</h5>
+        <p>Hayvan sahiplendirmeyi ücretsiz ve güvenilir hale getirmek için kurulan bir platform. Aynı zamanda barınaklara destek sağlayan bir topluluk.</p>
+      </div>
+
+      <!-- Hızlı Erişim -->
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+        <h6 class="text-uppercase fw-bold mb-3">Hızlı Erişim</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Anasayfa</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Yuva Arayanlar</a></li>
+          <li><a href="#vet" class="text-light text-decoration-none">Veterinerler</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Petshop</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Bağış Yap</a></li>
+        </ul>
+      </div>
+
+      <!-- İletişim Bilgileri -->
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-4">
+        <h6 class="text-uppercase fw-bold mb-3">İletişim</h6>
+        <p><i class="fas fa-home me-2"></i> İstanbul, Türkiye</p>
+        <p><i class="fas fa-envelope me-2"></i> info@miyhav.com</p>
+        <p><i class="fas fa-phone me-2"></i> +90 532 123 45 67</p>
+        <p><i class="fas fa-clock me-2"></i> 09:00 - 18:00 (Hafta içi)</p>
+      </div>
+
+      <!-- Sosyal Medya -->
+      <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+        <h6 class="text-uppercase fw-bold mb-3">Bizi Takip Edin</h6>
+        <a href="#" class="text-light me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-light me-3 fs-5"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-light me-3 fs-5"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-light me-3 fs-5"><i class="fab fa-youtube"></i></a>
+      </div>
+
+    </div>
+
+    <!-- Alt Bilgi -->
+    <div class="text-center mt-4 pt-3 border-top border-secondary">
+      <p class="mb-0">&copy; 2025 MiyHav | Tüm Hakları Saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+
+  // Mama form
+  const mamaForm = document.getElementById("mamaForm");
+  mamaForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    if (!mamaForm.checkValidity()) {
+      mamaForm.classList.add('was-validated');
+      return;
+    }
+
+    const bagisData = {
+      tur: 'mama',
+      marka: document.getElementById('mamaMarka').value,
+      miktar: parseInt(document.getElementById('miktar').value),
+      teslimSekli: document.getElementById('teslimSekli').value
+    };
+
+    fetch('http://localhost:3000/api/bagis', {  // URL düzeltildi
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(bagisData)
+    })
+      .then(res => res.json())
+      .then(data => {
+        alert(data.message || 'Mama bağışınız için teşekkürler!');
+        mamaForm.reset();
+        mamaForm.classList.remove('was-validated');
+      })
+      .catch(() => alert('Bağış kaydedilirken hata oluştu.'));
+  });
+
+  // Para form
+  const paraForm = document.getElementById('paraForm');
+  paraForm.addEventListener('submit', (e) => {  // submit hatası düzeltildi
+    e.preventDefault();
+
+    const emailInput = paraForm.querySelector('#email');
+    if (emailInput.value.trim() === '') {
+      emailInput.removeAttribute('required');
+    } else {
+      emailInput.setAttribute('required', 'required');
+    }
+
+    if (!paraForm.checkValidity()) {
+      paraForm.classList.add('was-validated');
+      return;
+    }
+
+    const bagisData = {
+      tur: 'para',
+      miktar: parseFloat(document.getElementById('bagisTutar').value),
+      isim: document.getElementById('isim').value.trim() || null,
+      email: emailInput.value.trim() || null,
+      odemeYontemi: document.getElementById('odemeYontemi').value
+    };
+
+    fetch('http://localhost:3000/api/bagis', {  // URL düzeltildi
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(bagisData)
+    })
+      .then(res => res.json())
+      .then(data => {
+        alert(data.message || 'Para bağışınız için teşekkürler!');
+        paraForm.reset();
+        paraForm.classList.remove('was-validated');
+      })
+      .catch(() => alert('Bağış kaydedilirken hata oluştu.'));
+  });
+
+})();
+</script>
+<script src="../js/pasifLogin.js"></script>
+
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+</body>
+</html>

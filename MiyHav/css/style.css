@@ -1,0 +1,111 @@
+
+
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+}
+
+  .accordion-button {
+    background-color: #ffffff;  
+    color: #333; 
+  }
+
+  .accordion-button:not(.collapsed) {
+    background-color: #FFDBDB; /* Açıldığında rengi */
+    color: #222;
+  }
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem #FFDBDB
+}
+  .filter-section label {
+      font-weight: 500;
+    }
+    .card {
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.02);
+    }
+     .filter-section {
+      position: sticky;
+      top: 0;
+    }
+    .favorite {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      cursor: pointer;
+      font-size: 1.4rem;
+      color: #ccc;
+    }
+    .favorite.active {
+      color: red;
+    }
+
+    .btn-tum {
+  background-color: #343a40; /* Bootstrap btn-dark renginin aynısı */
+  color: white;
+  border: none;
+}
+
+.btn-tum:hover {
+  background-color: #23272b;
+    color: #bcb4af;
+
+}
+
+.btn-kopek {
+  background-color: #4d301d; /* Köpek ilanı rengi */
+  color: white;
+  border: none;
+}
+
+.btn-kopek:hover {
+  background-color: #3a2415;
+  color: #bcb4af;
+}
+
+.btn-kedi {
+  background-color: #ffdbdb; /* Kedi ilanı rengi */
+  color: #4d301d; /* Daha iyi görünmesi için koyu yazı rengi */
+  border: none;
+}
+
+.btn-kedi:hover {
+  background-color: #e6c6c6;
+}
+
+.custom-pink-btn {
+  background-color: #FFDBDB;
+  color: black;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.custom-pink-btn:hover,
+.custom-pink-btn:focus {
+  background-color: #e6c3c3; /* Biraz daha koyu ton hover için */
+  color: black;
+  outline: none;
+  box-shadow: none;
+}
+
+
+@media (max-width: 1246px) {
+  body {
+    margin-top: 159px; /* Küçük ekranlar için daha fazla boşluk */
+  }
+}
+
+@media (max-width: 1202px) {
+  body {
+    margin-top: 147px; /* Küçük ekranlar için daha fazla boşluk */
+  }
+}
+@media (max-width: 992px) {
+  body {
+    margin-top: 197px; /* Küçük ekranlar için daha fazla boşluk */
+  }
+}
+

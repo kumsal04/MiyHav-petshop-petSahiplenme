@@ -1,0 +1,224 @@
+[
+  {
+    "siparisId": 1754644301693,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 1,
+        "isim": "N&D Tavuklu Tahılsız Yetişkin Kedi Maması 1.5kg",
+        "fiyat": 429,
+        "gorsel": "../img/cat-product-1.webp",
+        "adet": 3
+      },
+      {
+        "id": 5,
+        "isim": "Gimcat Claire Elekli Kedi Kumu Paspası 55x75 Mavi",
+        "fiyat": 999,
+        "gorsel": "../img/cat-product-5.jpeg",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 2286,
+    "tarih": "2025-08-08T09:11:41.693Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754644335440,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 1,
+        "isim": "N&D Tavuklu Tahılsız Yetişkin Kedi Maması 1.5kg",
+        "fiyat": 429,
+        "gorsel": "../img/cat-product-1.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 429,
+    "tarih": "2025-08-08T09:12:15.440Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754648959274,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 4,
+        "isim": "Gimcat Kedi Macunu Derma Paste 50 Gr",
+        "fiyat": 499,
+        "gorsel": "../img/cat-product-4.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 499,
+    "tarih": "2025-08-08T10:29:19.274Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754649471363,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 7,
+        "isim": "Reflex Kuzulu Pirinçli ve Sebzeli Yetişkin Köpek Maması 3kg",
+        "fiyat": 429,
+        "gorsel": "../img/dog-product-1.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 429,
+    "tarih": "2025-08-08T10:37:51.363Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754649977859,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 6,
+        "isim": "Tom Çıkarılabilir Minderli Ultra Yumuşak Kedi Yatağı",
+        "fiyat": 789,
+        "gorsel": "../img/cat-product-7.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 789,
+    "tarih": "2025-08-08T10:46:17.859Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754656163430,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 1,
+        "isim": "N&D Tavuklu Tahılsız Yetişkin Kedi Maması 1.5kg",
+        "fiyat": 429,
+        "gorsel": "../img/cat-product-1.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 429,
+    "tarih": "2025-08-08T12:29:23.430Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754664174249,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 8,
+        "isim": "Pro Plan Puppy Small&Mini Sensitive Skin Somonlu Küçük Irk Yavru Köpek Maması 3kg",
+        "fiyat": 1139,
+        "gorsel": "../img/dog-product-2.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 1139,
+    "tarih": "2025-08-08T14:42:54.249Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754664708261,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 2,
+        "isim": "Zilli Top Oyuncak",
+        "fiyat": 39,
+        "gorsel": "../img/cat-product-2.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 39,
+    "tarih": "2025-08-08T14:51:48.261Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754665576721,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 2,
+        "isim": "Zilli Top Oyuncak",
+        "fiyat": 39,
+        "gorsel": "../img/cat-product-2.webp",
+        "adet": 1
+      },
+      {
+        "id": 1,
+        "isim": "N&D Tavuklu Tahılsız Yetişkin Kedi Maması 1.5kg",
+        "fiyat": 429,
+        "gorsel": "../img/cat-product-1.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 468,
+    "tarih": "2025-08-08T15:06:16.721Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754665646465,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 3,
+        "isim": "Kedi Yaş Mama",
+        "fiyat": 200,
+        "gorsel": "../img/cat-product-3.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 200,
+    "tarih": "2025-08-08T15:07:26.465Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754666570608,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 1,
+        "isim": "N&D Tavuklu Tahılsız Yetişkin Kedi Maması 1.5kg",
+        "fiyat": 429,
+        "gorsel": "../img/cat-product-1.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 429,
+    "tarih": "2025-08-08T15:22:50.608Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754666671577,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 1,
+        "isim": "N&D Tavuklu Tahılsız Yetişkin Kedi Maması 1.5kg",
+        "fiyat": 429,
+        "gorsel": "../img/cat-product-1.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 429,
+    "tarih": "2025-08-08T15:24:31.577Z",
+    "durum": "Hazırlanıyor"
+  },
+  {
+    "siparisId": 1754666715297,
+    "musteriId": 1,
+    "urunler": [
+      {
+        "id": 1,
+        "isim": "N&D Tavuklu Tahılsız Yetişkin Kedi Maması 1.5kg",
+        "fiyat": 429,
+        "gorsel": "../img/cat-product-1.webp",
+        "adet": 1
+      }
+    ],
+    "toplamTutar": 429,
+    "tarih": "2025-08-08T15:25:15.297Z",
+    "durum": "Hazırlanıyor"
+  }
+]

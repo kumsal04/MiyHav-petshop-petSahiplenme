@@ -1,0 +1,16 @@
+[
+  {
+    "id": 6,
+    "isim": "Tom Çıkarılabilir Minderli Ultra Yumuşak Kedi Yatağı",
+    "fiyat": 789,
+    "gorsel": "../img/cat-product-7.webp",
+    "adet": 1
+  },
+  {
+    "id": 2,
+    "isim": "Zilli Top Oyuncak",
+    "fiyat": 39,
+    "gorsel": "../img/cat-product-2.webp",
+    "adet": 1
+  }
+]
